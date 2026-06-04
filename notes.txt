@@ -7,26 +7,21 @@ There are 2 types of headers :
 2. User Defines = Created by users, Written inside " " , Example: #include "myfile.h"
 
 ---------------------------------------------------------------------------------------------------------------------
-Value categories in C++
-C++ expressions are divided based on whether they have an identity (memory location) and whether they are temporary.
-
-Category	        Meaning	                        Example
-lvalue	    Has a name/location in memory	        x, arr[0]
-prvalue	    Pure temporary value	                5, x+2
-xvalue	    Expiring object that can be moved	    std::move(x)
-
-Combined categories:
-glvalue = lvalue + xvalue
-→ Has identity
-rvalue = prvalue + xvalue
-→ Temporary or movable value
----------------------------------------------------------------------------------------------------------------------
 Datatype suffixes in C++ :
 Suffixes are letters added after values to tell the compiler the datatype of the value.
 Used to specify the exact datatype and avoid automatic conversion.
 
 float x = 3.45;   // 3.45 is double by default
 float y = 3.45f;  // explicitly float
+---------------------------------------------------------------------------------------------------------------------
+
+Types of Control Structures in C++ :
+Control structures are used to control the flow of execution in a program.
+1. Sequential - statements execute one after another (flow : top->bottom)
+2. Selection(Decision) - execute based on conditions (or make decisions based on condition) , types : if, if-else, switch
+3. Iteration / Loop - used to repeat block of code , types : while, do-while, for
+4. Jump control - used to transfer control - break, continue, return, goto
+
 ---------------------------------------------------------------------------------------------------------------------
 
 
