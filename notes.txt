@@ -23,5 +23,21 @@ Control structures are used to control the flow of execution in a program.
 4. Jump control - used to transfer control - break, continue, return, goto
 
 ---------------------------------------------------------------------------------------------------------------------
+STL Containers 
 
-
+| Container            | Ordered?          | Duplicate?     | Internal DS          | Search     | Insert          | Delete          | Edge Cases / Notes                             |
+| -------------------- | ----------------- | -------------- | -------------------- | ---------- | --------------- | --------------- | ---------------------------------------------- |
+| `vector`             | ✅ Insertion order | ✅ Yes          | Dynamic Array        | O(n)       | End → O(1) avg  | End → O(1)      | Middle insert/delete = O(n), continuous memory |
+| `set`                | ✅ Sorted          | ❌ No           | Red Black Tree       | O(log n)   | O(log n)        | O(log n)        | Unique sorted elements                         |
+| `multiset`           | ✅ Sorted          | ✅ Yes          | Red Black Tree       | O(log n)   | O(log n)        | O(log n)        | Multiple duplicates allowed                    |
+| `unordered_set`      | ❌ Unordered       | ❌ No           | Hash Table           | O(1) avg   | O(1) avg        | O(1) avg        | Worst case O(n) due to collisions              |
+| `unordered_multiset` | ❌ Unordered       | ✅ Yes          | Hash Table           | O(1) avg   | O(1) avg        | O(1) avg        | Duplicate allowed + no ordering                |
+| `map`                | ✅ Sorted by key   | Keys unique    | Red Black Tree       | O(log n)   | O(log n)        | O(log n)        | Stores key-value pairs                         |
+| `multimap`           | ✅ Sorted by key   | Duplicate keys | Red Black Tree       | O(log n)   | O(log n)        | O(log n)        | Multiple same keys allowed                     |
+| `unordered_map`      | ❌ Unordered       | Keys unique    | Hash Table           | O(1) avg   | O(1) avg        | O(1) avg        | Fastest map usually                            |
+| `unordered_multimap` | ❌ Unordered       | Duplicate keys | Hash Table           | O(1) avg   | O(1) avg        | O(1) avg        | Same key multiple times                        |
+| `queue`              | FIFO               | ✅ Yes          | Deque                | O(1) front | O(1)            | O(1)            | No iterators/indexing                          |
+| `stack`              | LIFO              | ✅ Yes          | Deque                | O(1) top   | O(1)            | O(1)            | Only top accessible                            |
+| `deque`              | Insertion order   | ✅ Yes          | Dynamic Array Blocks | O(n)       | Front/Back O(1) | Front/Back O(1) | Faster front insertion than vector             |
+| `priority_queue`     | Heap order        | ✅ Yes          | Heap                 | O(1) top   | O(log n)        | O(log n)        | Largest element first by default               |
+| `list`               | Insertion order   | ✅ Yes          | Doubly Linked List   | O(n)       | O(1)            | O(1)            | No random access                               |
